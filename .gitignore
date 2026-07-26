@@ -1,0 +1,9 @@
+eink_display/config.py
+TP_lib/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.vscode/
+.idea/

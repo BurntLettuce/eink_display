@@ -1,0 +1,15 @@
+[Unit]
+Description=Last.fm now-playing e-ink display
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/pi/eink_display
+ExecStart=/usr/bin/python3 -m eink_display.main
+Restart=on-failure
+RestartSec=5
+User=pi
+
+[Install]
+WantedBy=multi-user.target
